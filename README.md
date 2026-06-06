@@ -1,2 +1,2 @@
 # my-jenkins-app
-sap demo
+sap demo-hi
